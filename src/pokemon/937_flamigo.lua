@@ -25,10 +25,20 @@ local ref_value_map = {
   ['x_mult'] = '_Xmult',
   -- Maelmc Ultra Beasts:
   ['unscalable_chips'] = '_chips',
+  ['unscalable_chips1'] = '_chips',
+  ['unscalable_chips2'] = '_chips',
   ['unscalable_mult'] = '_mult',
+  ['unscalable_mult1'] = '_mult',
+  ['unscalable_mult2'] = '_mult',
   ['unscalable_Xmult'] = '_Xmult',
+  ['unscalable_Xmult1'] = '_Xmult',
+  ['unscalable_Xmult2'] = '_Xmult',
   ['unscalable_xmult'] = '_Xmult',
+  ['unscalable_xmult1'] = '_Xmult',
+  ['unscalable_xmult2'] = '_Xmult',
   ['unscalable_x_mult'] = '_Xmult',
+  ['unscalable_x_mult1'] = '_Xmult',
+  ['unscalable_x_mult2'] = '_Xmult',
 }
 
 -- Flamigo 937
