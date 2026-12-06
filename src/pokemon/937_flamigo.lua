@@ -23,6 +23,12 @@ local ref_value_map = {
   -- Non-Pokermon values:
   ['xmult'] = '_Xmult',
   ['x_mult'] = '_Xmult',
+  -- Maelmc Ultra Beasts:
+  ['unscalable_chips'] = '_chips',
+  ['unscalable_mult'] = '_mult',
+  ['unscalable_Xmult'] = '_Xmult',
+  ['unscalable_xmult'] = '_Xmult',
+  ['unscalable_x_mult'] = '_Xmult',
 }
 
 -- Flamigo 937
