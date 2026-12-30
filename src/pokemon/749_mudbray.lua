@@ -5,7 +5,7 @@ local mudbray = {
   loc_vars = function(self, info_queue, card)
     return { vars = { card.ability.extra.mult_mod, card.ability.extra.rounds } }
   end,
-  rarity = 1,
+  rarity = 2,
   cost = 5,
   stage = "Basic",
   ptype = "Earth",
