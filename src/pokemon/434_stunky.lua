@@ -16,9 +16,7 @@ local stunky = {
     if context.before and G.GAME.current_round.hands_left == 0 then
       for _, playing_card in ipairs(context.scoring_hand) do
         if SMODS.pseudorandom_probability(card, 'agar_stunky', 1, card.ability.extra.odds) then
-          AG.defer(function()
-            playing_card:set_seal('Purple')
-          end)
+          playing_card:set_seal('Purple', true)
         end
       end
       return {
@@ -48,9 +46,7 @@ local skuntank = {
     if context.before and G.GAME.current_round.hands_left == 0 then
       for _, playing_card in ipairs(context.scoring_hand) do
         if SMODS.pseudorandom_probability(card, 'agar_stunky', 1, card.ability.extra.odds) then
-          AG.defer(function()
-            playing_card:set_seal('Purple')
-          end)
+          playing_card:set_seal('Purple', true)
         end
       end
       return {
