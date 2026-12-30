@@ -366,6 +366,29 @@ return {
                     "contains a {C:attention}Queen",
                 }
             },
+            j_agar_stunky = {
+                name = "Stunky",
+                text = {
+                    "In {C:attention}final hand{} of round,",
+                    "each scoring card has",
+                    "a {C:green}#1# in #2#{} chance to",
+                    "gain a {C:purple}Purple Seal",
+                    "{C:inactive,s:0.8}(Evolves after {C:attention,s:0.8}#3#{C:inactive,s:0.8} rounds)",
+                }
+            },
+            j_agar_skuntank = {
+                name = "Skuntank",
+                text = {
+                    "In {C:attention}final hand{} of round,",
+                    "each scoring card has",
+                    "a {C:green}#1# in #2#{} chance to",
+                    "gain a {C:purple}Purple Seal",
+                    "{br:2}ERROR - CONTACT STEAK",
+                    "{C:purple}Purple Seals{} create an",
+                    "additional {C:purple}Tarot{} card",
+                    "when discarded",
+                }
+            },
             -- j_poke_mega_lucario = {
             --     name = "Mega Lucario",
             --     text = {
@@ -1477,6 +1500,7 @@ return {
             agar_double_kick_ex = "Double Kick!",
             agar_rock_slide_ex = "Rock Slide!",
             agar_soul_heart = "Soul-Heart",
+            agar_poison_gas_ex = "Poison Gas!",
 
             cards_singular = "card",
             cards_plural = "cards",

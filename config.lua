@@ -11,6 +11,7 @@ return {
   groudon = true,
   rayquaza = false,
   combee = true,
+  stunky = true,
   lake_trio = true,
   dialga = true,
   palkia = true,
