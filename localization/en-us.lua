@@ -383,10 +383,10 @@ return {
                     "each scoring card has",
                     "a {C:green}#1# in #2#{} chance to",
                     "gain a {C:purple}Purple Seal",
-                    "{br:2}ERROR - CONTACT STEAK",
-                    "{C:purple}Purple Seals{} create an",
-                    "additional {C:purple}Tarot{} card",
-                    "when discarded",
+                    -- "{br:2}ERROR - CONTACT STEAK",
+                    -- "{C:purple}Purple Seals{} create an",
+                    -- "additional {C:purple}Tarot{} card",
+                    -- "when discarded",
                 }
             },
             -- j_poke_mega_lucario = {

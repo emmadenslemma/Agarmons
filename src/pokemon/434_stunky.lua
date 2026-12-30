@@ -1,13 +1,13 @@
 local stunky = {
   name = "stunky",
-  config = { extra = { rounds = 5, odds = 2 } },
+  config = { extra = { rounds = 5, odds = 3 } },
   loc_vars = function(self, info_queue, card)
     info_queue[#info_queue+1] = G.P_SEALS.Purple
     local num, dem = SMODS.get_probability_vars(card, 1, card.ability.extra.odds)
     return { vars = { num, dem, card.ability.extra.rounds } }
   end,
   rarity = 2,
-  cost = 6,
+  cost = 5,
   stage = "Basic",
   ptype = "Dark",
   gen = 4,
@@ -37,7 +37,7 @@ local skuntank = {
     return { vars = { num, dem } }
   end,
   rarity = "poke_safari",
-  cost = 9,
+  cost = 7,
   stage = "One",
   ptype = "Dark",
   gen = 4,
@@ -54,18 +54,18 @@ local skuntank = {
         colour = G.C.PURPLE
       }
     end
-    if context.discard and context.other_card.seal == 'Purple' and not context.other_card.debuff
-        and #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then
-      G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1
-      AG.defer(function()
-        SMODS.add_card({ set = 'Tarot', key_append = '8ba' })
-        G.GAME.consumeable_buffer = 0
-      end)
-      return {
-        message = localize('k_plus_tarot'),
-        colour = G.C.PURPLE
-      }
-    end
+    -- if context.discard and context.other_card.seal == 'Purple' and not context.other_card.debuff
+    --     and #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then
+    --   G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1
+    --   AG.defer(function()
+    --     SMODS.add_card({ set = 'Tarot', key_append = '8ba' })
+    --     G.GAME.consumeable_buffer = 0
+    --   end)
+    --   return {
+    --     message = localize('k_plus_tarot'),
+    --     colour = G.C.PURPLE
+    --   }
+    -- end
   end
 }
 
